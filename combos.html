@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilosCombos.css">
+</head>
+<body id = "combosPagina">
+    <header>  
+    <nav class="navHeaderMenu">
+        <img style="width: 120px; height: 120px;" src="logo.png" alt="logo">
+
+        <ul class="listaHeader">
+            <li class="liOption"><a href="index.html">Inicio</a></li>
+            <li class="liOption"><a href="menu.html">Menú</a></li>
+            <li class="liOption"><a href="combos.html">Combos</a></li>
+            <li class="liOption"> <a href="juego.html">Gana Descuento!</a></li>
+            <li class="liOption"><a href="about.html">Nosotros</a></li> 
+            <li class="liOption"><a href="#contacto">Contacto</a></li>
+            <li class="liOption" id ="login"><a href="login.html">Login</a></li>
+            
+        </ul>
+    </nav>
+    </header>
+
+    <main class="container" id ="combosDiv">
+      <div class = "divCarrito">
+        <a href="carrito.html" class="carrito-icono">
+        🛒 <span id="contador-carrito">0</span>
+      </a>
+      </div>
+    <h1 class="section-title">¡Nuestras ofertas más populares!</h1>
+    
+  </main>
+
+  <footer id ="contacto">
+        <div class="footerContenedor">
+        <div class="footerSeccion">
+        <h3>Contacto</h3>
+        <p>📍 Dirección: Av. Principal 123, Lima</p>
+        <p>📞 Teléfono: +51 987 654 321</p>
+        <p>✉️ Correo: TomatitoPizza@gmail.com</p>
+        </div>
+
+        <div class="footerSeccion">
+        <h3>Enlaces rápidos</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="combos.html">Combos</a></li>
+                <li><a href="pedidos.html">Ordena tu Pizza!</a></li>
+                <li><a href="nosotros.html">Acerca de nosotros</a></li>
+                
+            </ul>
+        </div>
+
+        <div class="footerSeccion">
+        <h3>Síguenos</h3>
+        <p>
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">Twitter</a>
+        </p>
+        </div>
+    </div>
+  <p class="footerCopy">© 2025 Gastronómica Tomatito’s S.A.C. Todos los derechos reservados.</p>
+</footer>
+
+    <template id="templateComboCard">
+    <div class="combo-card">
+      <div class="combo-img-container">
+        <img src="" alt="" class="combo-img">
+      </div>
+      <div class="combo-info">
+        <span class="tag"></span>
+        <h2 class="combo-title"></h2>
+        <p class="combo-desc"></p>
+        <p class="combo-price">Desde <span></span></p>
+        <button class="btn-carrito">Agregar al carrito</button>
+      </div>
+    </div>
+  </template>
+
+<script src = "usuarioLogeado.js"></script>
+<script src = "carrito.js"></script>
+<script type = "module" src = "menu.js"></script>
+</body>
+</html>

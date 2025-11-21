@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Menú de Pizzería">
+    <title>Pizzería</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="estilosMenu.css">
+</head>
+<body id = "menuPagina">
+
+    <header>  
+    <nav class="navHeaderMenu">
+        <img style="width: 120px; height: 120px;" src="logo.png" alt="logo">
+
+        <ul class="listaHeader">
+            <li class="liOption"><a href="index.html">Inicio</a></li>
+            <li class="liOption"><a href="menu.html">Menú</a></li>
+            <li class="liOption"><a href="combos.html">Combos</a></li>
+            <li class="liOption"> <a href="juego.html">Gana Descuento!</a></li>
+            <li class="liOption"><a href="about.html">Nosotros</a></li> 
+            <li class="liOption"><a href="#contacto">Contacto</a></li>
+            <li class="liOption" id ="login"><a href="login.html"></a></li>
+            
+        </ul>
+    </nav>
+    </header>
+    <main>
+        <h2 class="titulo-seccion">Pizzas <i class="fa-solid fa-bottle-water"></i></h2>
+        <a href="carrito.html" class="carrito-icono">
+    🛒 <span id="contador-carrito">0</span>
+</a>
+        <section id="pizzas" class="menu grid">
+          
+        </section>
+
+    <h2 class="titulo-seccion">Bebidas <i class="fa-solid fa-bottle-water"></i></h2>
+    <section id="bebidas">
+        
+        <div id = "bebidasDiv"class="menu flex">
+            
+        </div>
+    </section>
+    </main>
+    
+
+    <footer id ="contacto">
+        <div class="footerContenedor">
+        <div class="footerSeccion">
+        <h3>Contacto</h3>
+        <p>📍 Dirección: Av. Principal 123, Lima</p>
+        <p>📞 Teléfono: +51 987 654 321</p>
+        <p>✉️ Correo: TomatitoPizza@gmail.com</p>
+        </div>
+
+        <div class="footerSeccion">
+        <h3>Enlaces rápidos</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="combos.html">Combos</a></li>
+                <li><a href="pedidos.html">Ordena tu Pizza!</a></li>
+                <li><a href="nosotros.html">Acerca de nosotros</a></li>
+                
+            </ul>
+        </div>
+
+        <div class="footerSeccion">
+        <h3>Síguenos</h3>
+        <p>
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">Twitter</a>
+        </p>
+        </div>
+    </div>
+  <p class="footerCopy">© 2025 Gastronómica Tomatito’s S.A.C. Todos los derechos reservados.</p>
+    </footer>
+
+    <template id = "moldeCartaPizza">
+        <div class="item">
+            <img>
+            <h3></h3>
+            <p></p>
+            <span></span>
+            <button class="btn-carrito">Agregar al carrito</button>
+        </div>
+    </template>
+    <script src = "usuarioLogeado.js"></script>
+    <script src = "carrito.js"></script>
+    <script type = "module" src = "menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilosJuego.css">
+</head>
+<body>
+    <section id="juego-pizza">
+    <h2>🎮 Adivina la Pizza del Día</h2>
+    <p>Arrastra los ingredientes hacia la pizza. Si aciertas, ¡obtienes un descuento especial! 🍕</p>
+
+    <div class="contenedor-juego">
+        <div class="panel-ingredientes">
+            <h3>Ingredientes</h3>
+            <div class="lista-ingredientes">
+                <div class="ingrediente" draggable="true" data-ingrediente="salsa">🍅 Salsa</div>
+                <div class="ingrediente" draggable="true" data-ingrediente="queso">🧀 Queso</div>
+                <div class="ingrediente" draggable="true" data-ingrediente="pepperoni">🍖 Pepperoni</div>
+                <div class="ingrediente" draggable="true" data-ingrediente="jamón">🥓 Jamón</div>
+                <div class="ingrediente" draggable="true" data-ingrediente="piña">🍍 Piña</div>
+            </div>
+        </div>
+
+        <div class="panel-pizza">
+        <h3>Tu pizza</h3>
+        <div id="pizza-base" class="pizza-base">
+            <span class="texto-ayuda">Arrastra aquí los ingredientes</span>
+        </div>
+        <button id="btn-comprobar">Comprobar Pizza del Día</button>
+        <button id="btn-reiniciar">Reiniciar</button>
+        </div>
+    </div>
+
+    <div id="modal-resultado" class="modal">
+        <div class="modal-contenido">
+        <span id="cerrar-modal" class="cerrar">&times;</span>
+        <h2 id="titulo-resultado"></h2>
+        <p id="mensaje-resultado"></p>
+        </div>
+    </div>
+    </section>
+
+    <script src="juego-pizza.js"></script>
+
+</body>
+</html>

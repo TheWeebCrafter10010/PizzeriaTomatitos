@@ -1,0 +1,116 @@
+html{
+    height: 100%;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F7D7B5; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('imagenes/pizzaFondo.jpg'); 
+    background-size: cover;
+    background-position: center;
+    opacity: 0.25;
+    filter: blur(3px);
+    z-index: -1;
+}
+
+.login-container {
+    background: #FFF6E8; 
+    padding: 30px;
+    margin: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 330px;
+    text-align: center;
+    height: 45%;
+
+}
+.register-container {
+    background: #FFF6E8; 
+    padding: 30px;
+    margin: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 330px;
+    text-align: center;
+    height: 100%;
+
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #C0392B; 
+}
+
+input {
+    width: 80%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #FFB48A;
+    border-radius: 10px;
+    background-color: #FFF;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #F25C34;
+    outline: none;
+}
+
+/* Botón */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    background-color: #F25C34;  
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #D94B23;
+}
+
+/* Links */
+.register-link {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.register-link a {
+    color: #D84315;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.msg {
+    color: #C0392B;
+    margin-top: 8px;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="estilosMenu.css">
+    <script src="carrito.js" defer></script>
+    <link rel="stylesheet" href="carritoStyle.css">
+</head>
+<body>
+    <main>
+       <h2 class="tituloCarrito">Tu Carrito</h2> 
+      <div class="carrito-container" id="carritoContenedor">
+
+            
+        </div>
+        <div id="total-carrito">
+            Total: S/. <span id="valor-total"></span>
+        </div>
+     <button class ="btn-vaciar" onclick="comprarCarrito()">Comprar</button>     
+     <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar carrito</button>
+    </main>
+
+    <template id = "plantillaItem">
+        <div class="item-carrito" id="">
+            <img class="imagen" src="" alt="">
+            <h2 class="nombre"></h2>
+            <p class="descripcion"></p>
+            <span class="precio"></span>
+            <input class="cantidad" type="number">
+            <span class ="precio"></span>
+        </div> 
+    </template>
+
+    <script src ="carrito.js"> </script>
+    <script src = "carritoPagina.js"></script>
+
+</body>
+</html>

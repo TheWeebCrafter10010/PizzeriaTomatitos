@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header>  
+    <nav class="navHeaderMenu">
+        <img style="width: 120px; height: 120px;" src="logo.png" alt="logo">
+
+        <ul class="listaHeader">
+            <li class="liOption"><a href="index.html">Inicio</a></li>
+            <li class="liOption"><a href="menu.html">Menú</a></li>
+            <li class="liOption"><a href="combos.html">Combos</a></li>
+            <li class="liOption"> <a href="juego.html">Gana Descuento!</a></li>
+            <li class="liOption"><a href="about.html">Nosotros</a></li> 
+            <li class="liOption"><a href="#contacto">Contacto</a></li>
+            <li class="liOption" id ="login"><a href="login.html">Login</a></li>
+            
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+        <div class="banner animar-banner">
+            <p class="bienvenida animar-texto">
+                🍕 ¡Bienvenido a <span class="nombre-resaltado">Tomatito's</span>!  
+                <br>¡Vive la experiencia única de crear y disfrutar pizzas deliciosas, hechas a tu medida!
+            </p>
+
+            <div class="divContainer animar-contenedor">
+                <img src="imagenes/pizzaDeliciosa.jpg" alt="Pizza deliciosa" class="pizza-img animar-imagen">
+                <h2 class="slogan animar-slogan">Tu pizza, tu estilo.</h2>
+            </div>
+        </div>
+
+
+        <div class="acceso-menu animar-menu">
+            <p class="frase-menu">¿Listo para saborear algo increíble?</p>
+            <span class="flecha">➜</span>
+            <button class="boton-menu" onclick="location.href='menu.html'">¡Echale un vistazo al menu!</button>
+        </div>
+
+        <div class="combo-dia">
+            <div class="combo-card animar-combo">
+                <img src="imagenes/combo1.jpg" alt="Combo Pizza Grande" class="combo-img">
+                <div class="combo-info">
+                    <span class="tag">NUEVO</span>
+                    <h2 class="combo-title">COMBO PIZZA GRANDE 🍕</h2>
+                    <p class="combo-desc">
+                        ¡Perfecto para compartir! Disfruta de una pizza grande clásica con un delicioso complemento y una gaseosa de 1 litro.
+                    </p>
+                    <p class="combo-price">Desde <span>S/. 39.90</span></p>
+                    <button class="boton-combo" onclick="location.href='combos.html'">Ordenar ahora</button>
+                </div>
+            </div>
+
+            <div class="combo-texto">
+                <p class="texto-dia">¡Combo del día!</p>
+            </div>
+        </div>
+
+
+
+    </main>
+
+    <footer id ="contacto">
+        <div class="footerContenedor">
+        <div class="footerSeccion">
+        <h3>Contacto</h3>
+        <p>📍 Dirección: Av. Principal 123, Lima</p>
+        <p>📞 Teléfono: +51 987 654 321</p>
+        <p>✉️ Correo: TomatitoPizza@gmail.com</p>
+        </div>
+
+        <div class="footerSeccion">
+        <h3>Enlaces rápidos</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="combos.html">Combos</a></li>
+                <li><a href="pedidos.html">Ordena tu Pizza!</a></li>
+                <li><a href="nosotros.html">Acerca de nosotros</a></li>
+                
+            </ul>
+        </div>
+
+        <div class="footerSeccion">
+        <h3>Síguenos</h3>
+        <p>
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">Twitter</a>
+        </p>
+        </div>
+    </div>
+  <p class="footerCopy">© 2025 Gastronómica Tomatito’s S.A.C. Todos los derechos reservados.</p>
+    </footer>
+    <script src = "usuarioLogeado.js"></script>
+</body>
+
+</html>
+
